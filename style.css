@@ -1,0 +1,158 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica, sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    color: white;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #141414;
+    padding: 25px 20px;
+    border-right: 1px solid #222;
+    position: fixed;
+}
+
+.logo {
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.sidebar nav ul {
+    list-style: none;
+}
+
+.sidebar nav ul li {
+    margin: 18px 0;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 8px 10px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.sidebar nav ul li:hover,
+.sidebar nav ul .active {
+    background: #1f1f1f;
+}
+
+/* Main Area */
+.main-content {
+    margin-left: 230px;
+    width: calc(100% - 230px);
+    padding: 20px;
+}
+
+/* Topbar */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #222;
+}
+
+.topbar h1 {
+    font-size: 26px;
+    font-weight: 500;
+}
+
+/* Profile Icon */
+.profile .circle {
+    background: #363636;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: cyan;
+    font-weight: 600;
+    font-size: 16px;
+    border: 2px solid cyan;
+}
+
+/* Board */
+.board {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+/* Column */
+.column-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.backlog {
+    background: rgba(0,162,255,0.2);
+    color: #00a2ff;
+}
+
+.design {
+    background: rgba(177,0,255,0.2);
+    color: #b100ff;
+}
+
+.todo {
+    background: rgba(255,166,0,0.2);
+    color: #ffa500;
+}
+
+.doing {
+    background: rgba(255,60,60,0.2);
+    color: #ff3c3c;
+}
+
+/* Cards */
+.card {
+    background: #1c1c1c;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 0 10px rgba(0,255,255,0.1);
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Neon colors */
+.card-blue { border-left: 4px solid #00a2ff; }
+.card-purple { border-left:4px solid #b100ff; }
+.card-orange { border-left: 4px solid #ffa500; }
+.card-red { border-left:4px solid #ff3c3c; }
+
+/* Hover effect */
+.card:hover {
+    transform: scale(1.03);
+    background: #262626;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .board {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(ma-width: 600px) {
+    .board {
+        grid-template-columns: 1fr;
+    }
+}
